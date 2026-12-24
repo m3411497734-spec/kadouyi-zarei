@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://m3411497734-spec.github.io/kadouyi-zarei/sitemap.xml
