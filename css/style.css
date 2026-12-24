@@ -244,6 +244,7 @@ ul[role="list"] {
 }
 
 .btn--sm {
+  min-height: 44px;
   padding: 0.55rem 1.05rem;
   font-size: var(--fs-300);
 }
